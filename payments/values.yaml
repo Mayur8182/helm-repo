@@ -1,0 +1,5 @@
+image:
+   repository: busybox
+   tag: latest
+   pullpolicy: IfNotPresent
+appMessage : "PAYMENT SERVEICE"
